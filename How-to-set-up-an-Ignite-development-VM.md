@@ -47,7 +47,7 @@ How to set up an Ignite development VM
     The explicit bind address is necessary to allow the host to connect over
     the forwarded port.
 
- 10. Point your browser to http://localhost:8000/admin/ and create the
+ 10. Point your browser to `http://localhost:8000/admin/` and create the
      necessary Project and Challenge entities: look in `settings_ignite.py` for
      their respective slugs.
 
