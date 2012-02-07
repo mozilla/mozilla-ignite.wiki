@@ -42,6 +42,7 @@ How to set up an Ignite development VM
     to set up the requirements and the database connection.
 
  9. Run the development server with:
+    
         DJANGO_SITE=ignite ./manage.py runserver 0.0.0.0:8000
     
     The explicit bind address is necessary to allow the host to connect over
