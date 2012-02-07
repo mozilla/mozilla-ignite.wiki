@@ -10,7 +10,7 @@ How to set up an Ignite development VM
         git clone git@github.com:rossbruniges/mozilla-ignite.git
         ln -s mozilla-ignite playdoh/
 
- 3. Run `vagrant up`, but hit Ctrl-C twice as soon as 'VM booted and ready for
+ 3. Run `vagrant up`, but hit `Ctrl-C` twice as soon as 'VM booted and ready for
     use' shows up. Then run `vagrant halt` to shut down the VM. Open up
     VirtualBox, find the VM you just created, find the SATA controller in the
     storage settings and tick the "Use host I/O cache" checkbox. Then return to
